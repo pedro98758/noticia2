@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: gray;
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+:root {
+    --primary-color: rgb(0, 229, 255);
+    --secundary-color: rgb(2, 78, 87);
+    --text-color: rgb(42, 60, 175);
+}
+header {
+    margin: 20px 20px;
+    border: 3px solid var(--secundary-color);
+    border-radius: 10px;
+
+    display: flex;
+    gap: 10px;
+    align-items: center; /*Alinhamento Vertical*/
+    justify-content: center; /*Alinhamento Horizontal*/
+    background-color: var(--primary-color);
+}
+header img {
+    width: 30vw;
+}
+header h1 {
+    font-size: 10vw;
+    color: var(--text-color);
+}
+.noticias {
+    margin: 20px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.nilce {
+    width: 30%;
+    padding: 15px;
+    border: 3px solid var(--secundary-color);
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.nilce h2 {
+    text-align: center;
+    margin-bottom: 5px;
+}
