@@ -53,7 +53,7 @@ function exibir_noticias(){
     noticias.forEach(noticia => {
         html += `
             <article class="nilce">
-                <img src="${noticia.imagem}" onclick="abrir_Lightbox(this)" alt="">
+                <img src="${noticia.imagem}" onclick="abrir_Lightbox(this)" alt="${noticia.titulo}">
                 <h2>${noticia.titulo}</h2>
                 <p>${noticia.descricao}</p>
                 <a href="${noticia.link}">Leia mais sobre...</a>
