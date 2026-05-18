@@ -8,7 +8,7 @@
     <script src="../js/noticias.js"></script>
     <title>Noticias</title>
 </head>
-<body class="claro">
+<body class="claro" onload="exibir_noticias()">
     <header>
         <button onclick="alterar_tema()">Tema</button>
         <img src="../img/news.png" alt="webnews">
@@ -18,26 +18,7 @@
 
     </nav>
     <main>
-        <section class="noticias">
-            <article class="nilce">
-                <img src="../img/news.png" onclick="abrir_Lightbox(this)" alt="">
-                <h2>Nilce</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi, reprehenderit aliquid. Qui, praesentium.</p>
-                <a href="#">Leia mais sobre...</a>
-            </article>
-            <article class="nilce">
-                <img src="../img/news.png" onclick="abrir_Lightbox(this)" alt="">
-                <h2>Nilce</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi, reprehenderit aliquid. Qui, praesentium.</p>
-                <a href="#">Leia mais sobre...</a>
-            </article>
-            <article class="nilce">
-                <img src="../img/news.png" onclick="abrir_Lightbox(this)" alt="">
-                <h2>Nilce</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi, reprehenderit aliquid. Qui, praesentium.</p>
-                <a href="#">Leia mais sobre...</a>
-            </article>
-        </section>
+        <section class="noticias" id="noticias"></section>
         <div id="lightbox" class="lightbox" onclick="fechar_Lightbox()">
             <span class="fechar">&times;</span>
             <img class="lightbox-img" id="lightbox-img" src="">
