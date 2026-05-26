@@ -11,6 +11,10 @@ function alterar_tema() {
     }
 }
 
+function mudar_titulo(element) {
+    element.innerText = "Portal Zacarias";
+}
+
 function abrir_Lightbox(element) {
     var lightbox = document.getElementById("lightbox");
     var lightbox_img = document.getElementById("lightbox-img");
