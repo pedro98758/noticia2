@@ -6,7 +6,7 @@ async function conectar() {
         port: 3306,
         user: 'root',
         password: '',
-        database: noticiario
+        database: 'noticiario'
     });
     return conexao
 }
