@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="../ico/news.ico">
+    <link rel="stylesheet" href="../css/formulario.css">
+    <script src="../js/formulario.js"></script>
+
+    <title>Cadastrar Notícias</title>
+</head>
+
+<body class="claro">
+
+    <header>
+        <button class="botao_tema" onclick="alterar_tema()">Tema</button>
+        <img src="../img/news.png" alt="noticias">
+        <h1>Cadastrar Notícias</h1>
+    </header>
+
+    <nav></nav>
+
+    <main>
+        <section class="formulario">
+
+            <h2>Nova Notícia</h2>
+
+            <label for="titulo">Título</label>
+            <input type="text" id="titulo">
+
+            <label for="conteudo">Conteúdo</label>
+            <textarea id="conteudo"></textarea>
+
+            <label for="caminhoImagem">URL da Imagem</label>
+            <input type="text" id="caminhoImagem">
+
+            <label for="link">Link da Notícia</label>
+            <input type="text" id="link">
+
+            <button onclick="cadastrar_noticia()">
+                Cadastrar Notícia
+            </button>
+
+            <p id="mensagem"></p>
+
+        </section>
+    </main>
+
+    <footer></footer>
+
+</body>
+</html>

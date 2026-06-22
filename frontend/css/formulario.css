@@ -1,0 +1,117 @@
+:root {
+    --primary-color: #013f6af4;
+    --secondary-color: #810202;
+    --tertiary-color: #66c9fab1;
+    --text-color: #f9fafc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.escuro {
+    --primary-color: #66c9fab1;
+    --secondary-color: #f76565;
+    --tertiary-color: #013f6af4;
+    --text-color: #000951;
+}
+
+body {
+    background-color: var(--tertiary-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    margin: 15px 10px;
+    border: 3px solid var(--text-color);
+    border-radius: 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color);
+}
+
+.botao_tema {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+
+    padding: 1vh;
+    border: 2px solid var(--text-color);
+    border-radius: 10px;
+    background-color: var(--primary-color);
+
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+header img {
+    width: 20vw;
+}
+
+header h1 {
+    font-size: 5vw;
+    color: var(--text-color);
+}
+
+.formulario {
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+
+    border: 3px solid var(--text-color);
+    border-radius: 15px;
+
+    background-color: var(--primary-color);
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulario h2 {
+    text-align: center;
+}
+
+.formulario label {
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 10px;
+    border: 2px solid var(--text-color);
+    border-radius: 8px;
+}
+
+.formulario textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.formulario button {
+    padding: 12px;
+
+    border: 2px solid var(--text-color);
+    border-radius: 10px;
+
+    background-color: var(--secondary-color);
+    color: white;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: var(--tertiary-color);
+}
+
+#mensagem {
+    text-align: center;
+    font-weight: bold;
+}
