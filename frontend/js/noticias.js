@@ -32,7 +32,7 @@ async function exibir_noticias(){
     section.innerHTML = "<h2>Aguarde, carregando documento...</h2>"
  
     try {
-        const resposta = await fetch('http://127.0.0.1:3000/noticias');
+        const resposta = await fetch('http://noticias-backend-production-6a5b.up.railway.app/noticias');
         var noticias = await resposta.json();
  
         var html = "";
@@ -50,6 +50,6 @@ async function exibir_noticias(){
         section.innerHTML = html;
         }
         catch(erro) {
-            section.innerHTML('<h2>Erro ao carregar notícias.</h2>');
+            section.innerHTML = '<h2>Erro ao carregar notícias.</h2>';
         }
 }
