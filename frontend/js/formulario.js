@@ -40,7 +40,7 @@ async function cadastrar_noticia() {
     try {
 
         const resposta = await fetch(
-            "http://noticias-backend-production-6a5b.up.railway.app/noticias",
+            "https://noticias-backend-production-6a5b.up.railway.app/noticias",
             {
                 method: "POST",
                 headers: {

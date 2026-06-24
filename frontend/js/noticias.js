@@ -32,7 +32,7 @@ async function exibir_noticias(){
     section.innerHTML = "<h2>Aguarde, carregando documento...</h2>"
  
     try {
-        const resposta = await fetch('http://noticias-backend-production-6a5b.up.railway.app/noticias');
+        const resposta = await fetch('https://noticias-backend-production-6a5b.up.railway.app/noticias');
         var noticias = await resposta.json();
  
         var html = "";
